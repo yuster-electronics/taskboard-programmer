@@ -4,6 +4,17 @@
 @font-face {  
     src: url(VaisalaSans-Medium.woff2) format("truetype");
 }
+body {
+    margin: 0;
+    background: #444444;
+}
+.column {
+    box-sizing: border-box;
+    max-width: 360px;
+    margin: 0 auto;
+    padding: 1em;
+    background: #ffffff;
+}
 table {
     text-align: center;
 }
